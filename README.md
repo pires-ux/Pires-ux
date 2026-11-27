@@ -56,5 +56,5 @@ Aprofundar meus conhecimentos em C# e .NET, desenvolver projetos cada vez melhor
 ## 📫 Contato
 
 - **GitHub:** [pires-ux](https://github.com/pires-ux)
-- **LinkedIn:** [Meu perfil](https://www.linkedin.com/in/adriano-santos-728b37383/)
+- **LinkedIn:** [Meu perfil](https://www.linkedin.com/in/pires-ux/)
 - **Portfólio:** [Ver Portifolio](https://pires-ux.github.io/Portfolio/)
